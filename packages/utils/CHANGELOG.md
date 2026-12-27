@@ -1,5 +1,12 @@
 # @floating-ui/utils
 
+## 0.2.14
+
+### Patch Changes
+
+- fix(getContainingBlock): treat a `<body>` with `transform`, `filter` or other containing-block properties as the containing block of `position: fixed` elements
+- fix(isContainingBlock): treat elements with `filter` or `backdrop-filter` as containing blocks in Safari 26+
+
 ## 0.2.13
 
 ### Patch Changes

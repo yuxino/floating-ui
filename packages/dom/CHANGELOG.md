@@ -1,5 +1,15 @@
 # @floating-ui/dom
 
+## 1.8.2
+
+### Patch Changes
+
+- fix(autoUpdate): detect layout shifts after the reference is resized, including when it was initially empty or hidden, and stop observing when an update calls cleanup
+- fix(getContainingBlock): treat a `<body>` with `transform`, `filter` or other containing-block properties as the containing block of `position: fixed` elements
+- fix(getBoundingClientRect): account for the offset parent's scale when positioning across iframes
+- fix(isContainingBlock): treat elements with `filter` or `backdrop-filter` as containing blocks in Safari 26+
+- Update dependencies: `@floating-ui/utils@0.2.14`, `@floating-ui/core@1.8.2`
+
 ## 1.8.1
 
 ### Patch Changes

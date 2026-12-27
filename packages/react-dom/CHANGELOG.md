@@ -1,5 +1,13 @@
 # @floating-ui/react-dom
 
+## 2.1.11
+
+### Patch Changes
+
+- Prevent a late `useFloating` update from overwriting a newer position when async middleware finishes out of order.
+- fix: declare `@types/react` as an optional peer dependency so the type declarations resolve `react` under strict package manager layouts
+- Update dependencies: `@floating-ui/dom@1.8.2`
+
 ## 2.1.10
 
 ### Patch Changes

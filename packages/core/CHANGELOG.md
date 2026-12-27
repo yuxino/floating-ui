@@ -1,5 +1,12 @@
 # @floating-ui/core
 
+## 1.8.2
+
+### Patch Changes
+
+- fix(inline): preserve `contextElement` when resetting reference rects
+- Update dependencies: `@floating-ui/utils@0.2.14`
+
 ## 1.8.1
 
 ### Patch Changes
